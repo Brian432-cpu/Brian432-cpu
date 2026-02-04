@@ -26,7 +26,6 @@ Check out my repositories below for:
 - Linux and scripting automation
 
 ## 📫 Contact
-- +254741861371
-- kissingersumba1@gmail.com
+- Phone: +254741861371
 - Email: kissingersumba1@gmail.com
 - LinkedIn: https://www.linkedin.com/in/brian-sumba-b373652a5/
