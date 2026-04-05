@@ -20,10 +20,10 @@ I specialize in Infrastructure as Code, CI/CD automation, and secure cloud archi
 
 ## 📂 Featured Projects
 Check out my repositories below for:
-- Terraform infrastructure projects
-- CI/CD pipeline automation
-- Cloud security implementations
-- Linux and scripting automation
+- https://github.com/Brian432-cpu/e-commerce-kubernetes-docker-argocd-githubactions
+- https://github.com/Brian432-cpu/GCP-SMART-IOT-ANALYTICS-PLATFORM
+- https://github.com/Brian432-cpu/Personal-AI-Assistant
+- https://github.com/Brian432-cpu/Automated-Web-Infrastructure-Deployment-Monitoring-on-Google-Cloud-Terraform-Ansible-Python-Shell-
 
 ## 📫 Contact
 - Phone: +254741861371
